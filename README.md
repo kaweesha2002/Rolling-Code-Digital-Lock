@@ -2,6 +2,10 @@
 
 A professional-grade, low-level security system implemented in **AVR Assembly** for the **ATmega328P**. This project features a **Rolling Code algorithm (LFSR + entropy randomization)**, a **9's Complement Recovery system**, and a **Hardware-Triggered Factory Reset**.
 
+## 🎬 Demo
+
+[![RollingLock v1 demo](https://img.youtube.com/vi/VIDEO_ID/0.jpg)](https://youtu.be/VIDEO_ID)
+
 ## 📊 System Logic Flow
 
 The updated flowchart now includes the System Wipe logic triggered by the `*` key.
