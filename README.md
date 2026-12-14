@@ -4,7 +4,7 @@ A professional-grade, low-level security system implemented in **AVR Assembly** 
 
 ## 🎬 Demo
 
-[![RollingLock v1 demo](https://img.youtube.com/vi/VIDEO_ID/0.jpg)](https://youtube.com/shorts/IN5EKO0cIOo?feature=share)
+[![RollingLock v1 demo](docs/RollingLock%20v1%20hardware.jpg)](https://youtube.com/shorts/IN5EKO0cIOo?feature=share)
 
 ## 📊 System Logic Flow
 
